@@ -1,0 +1,16 @@
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\bin\Debug\net7.0-windows\LunchOrder.exe
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\bin\Debug\net7.0-windows\LunchOrder.deps.json
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\bin\Debug\net7.0-windows\LunchOrder.runtimeconfig.json
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\bin\Debug\net7.0-windows\LunchOrder.dll
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\bin\Debug\net7.0-windows\LunchOrder.pdb
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\obj\Debug\net7.0-windows\LunchOrder.Form1.resources
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\obj\Debug\net7.0-windows\LunchOrder.csproj.GenerateResource.cache
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\obj\Debug\net7.0-windows\LunchOrder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\obj\Debug\net7.0-windows\LunchOrder.AssemblyInfoInputs.cache
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\obj\Debug\net7.0-windows\LunchOrder.AssemblyInfo.cs
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\obj\Debug\net7.0-windows\LunchOrder.csproj.CoreCompileInputs.cache
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\obj\Debug\net7.0-windows\LunchOrder.dll
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\obj\Debug\net7.0-windows\refint\LunchOrder.dll
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\obj\Debug\net7.0-windows\LunchOrder.pdb
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\obj\Debug\net7.0-windows\LunchOrder.genruntimeconfig.cache
+C:\Users\FMayberry1s\Desktop\Review Exercises\ch10\LunchOrder\LunchOrder\obj\Debug\net7.0-windows\ref\LunchOrder.dll
